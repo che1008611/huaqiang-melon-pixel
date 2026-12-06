@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华强买瓜 · 像素剧场</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap">
+  <div id="tvFrame">
+    <canvas id="stage" width="1280" height="720"></canvas>
+
+    <!-- 开始遮罩 -->
+    <div id="overlay">
+      <div class="ovInner">
+        <div class="ovKicker">2003 · 石家庄 · 街边瓜摊</div>
+        <h1 class="ovTitle">华强买瓜</h1>
+        <div class="ovSub">像素剧场 · 原声复刻版</div>
+        <button id="startBtn">▶ 开演</button>
+        <div class="ovHint">Space 播放/暂停 · ←→ 跳幕 · R 重播 · M 静音 · F 全屏</div>
+      </div>
+    </div>
+
+    <!-- 控制条 -->
+    <div id="bar">
+      <div class="barRow">
+        <button id="btnPlay" title="播放/暂停">▶</button>
+        <button id="btnPrev" title="上一幕">⏮</button>
+        <button id="btnNext" title="下一幕">⏭</button>
+        <button id="btnReplay" title="重播">⟲</button>
+        <span id="sceneName">—</span>
+        <span id="idxLabel">00 / 10</span>
+        <span class="spacer"></span>
+        <span id="tc">00:00 / 00:00</span>
+        <button id="btnMute" title="静音">🔊</button>
+        <button id="btnFull" title="全屏">⛶</button>
+      </div>
+      <div id="prog"><div id="fill"></div><div id="ticks"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 原声音轨 = 动画时钟源 -->
+<audio id="track" src="audio.mp3" preload="auto"></audio>
+
+<script src="js/px.js"></script>
+<script src="js/art.js"></script>
+<script src="js/transitions.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

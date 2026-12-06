@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+vendor/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# build output
+dist/
+build/
+*.tmp
